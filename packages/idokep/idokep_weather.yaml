@@ -6,9 +6,9 @@ template:
   - weather:
     - unique_id: idokep
       name: "Időkép"
-      condition_template: "{{ states('sensor.idokep_condition') }}"
-      temperature_template: "{{ states('sensor.idokep_temperature')}}"
-      forecast_daily_template: >
+      condition: "{{ states('sensor.idokep_condition') }}"
+      temperature: "{{ states('sensor.idokep_temperature')}}"
+      forecast_daily: >
         {{
             [
             {
@@ -83,15 +83,15 @@ template:
             }
             ]
         }}
-      humidity_template: "{{ state_attr('weather.otthon', 'humidity') }}"
-      pressure_template: "{{ state_attr('weather.otthon', 'pressure') }}"
-      wind_speed_template: "{{ state_attr('weather.otthon', 'wind_speed') }}"
-      wind_bearing_template: "{{ state_attr('weather.otthon', 'wind_bearing') }}"
+      humidity: "{{ state_attr('weather.otthon', 'humidity') }}"
+      pressure: "{{ state_attr('weather.otthon', 'pressure') }}"
+      wind_speed: "{{ state_attr('weather.otthon', 'wind_speed') }}"
+      wind_bearing: "{{ state_attr('weather.otthon', 'wind_bearing') }}"
     - unique_id: idokep_hourly
       name: "Időkép órás"
-      condition_template: "{{ states('sensor.idokep_condition') }}"
-      temperature_template: "{{ states('sensor.idokep_temperature')}}"
-      forecast_hourly_template: >
+      condition: "{{ states('sensor.idokep_condition') }}"
+      temperature: "{{ states('sensor.idokep_temperature')}}"
+      forecast_hourly: >
         {{
             [
             {
@@ -240,7 +240,7 @@ template:
             }
             ]
         }}
-      humidity_template: "{{ state_attr('weather.otthon', 'humidity') }}"
-      pressure_template: "{{ state_attr('weather.otthon', 'pressure') }}"
-      wind_speed_template: "{{ state_attr('weather.otthon', 'wind_speed') }}"
-      wind_bearing_template: "{{ state_attr('weather.otthon', 'wind_bearing') }}"
+      humidity: "{{ state_attr('weather.otthon', 'humidity') }}"
+      pressure: "{{ state_attr('weather.otthon', 'pressure') }}"
+      wind_speed: "{{ state_attr('weather.otthon', 'wind_speed') }}"
+      wind_bearing: "{{ state_attr('weather.otthon', 'wind_bearing') }}"
